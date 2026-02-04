@@ -1,0 +1,44 @@
+.footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 4rem 0 2rem;
+    margin-top: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.col h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--foreground);
+}
+
+.col ul {
+    list-style: none;
+}
+
+.col li {
+    margin-bottom: 0.8rem;
+}
+
+.col a {
+    color: color-mix(in srgb, var(--foreground), transparent 40%);
+    transition: color 0.2s;
+}
+
+.col a:hover {
+    color: var(--primary);
+}
+
+.bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 2rem;
+    text-align: center;
+    color: color-mix(in srgb, var(--foreground), transparent 50%);
+    font-size: 0.9rem;
+}
